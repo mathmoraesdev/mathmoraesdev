@@ -2,7 +2,7 @@
 
 **Análise de Dados · Python · Power BI · SQL**
 
-Estudante de Ciência da Computação (UniLaSalle, 2029) e estagiário em Análise de Dados na Guarda Civil Municipal de São Leopoldo. Transformo dados operacionais em dashboards, automações e relatórios que apoiam decisões. 
+Estudante de Ciência da Computação (UniLaSalle, 2029) e estagiário em Análise de Dados na Guarda Civil Municipal de São Leopoldo. Transformo dados operacionais em dashboards, automações e relatórios que apoiam decisões. Também sou fundador da **Gauss Data**, consultoria de BI e automação.
 
 [LinkedIn](https://linkedin.com/in/matheus-moraes-dev-) · [E-mail](mailto:math.moraes.dev@gmail.com)
 
@@ -13,7 +13,7 @@ Plataforma interna com módulos de boletins, proteção à mulher, georreferenci
 `Python` `HTML/JavaScript` `Fuzzy matching`
 
 ### 📊 [Violência contra Mulheres em São Leopoldo](https://mathmoraesdev.github.io/dashboard-monitoramento-violencia-contra-a-mulher/)
-Dashboard público com 4.555 casos da SSP/RS (2022–2026), filtros, análise de tendência e exportação em CSV.
+Dashboard público com mais de 4.500 casos da SSP/RS desde 2022, filtros, análise de tendência e exportação em CSV.
 `Python` `HTML/JavaScript` `Web scraping`
 
 ### 🤖 [Job Monitor](https://github.com/mathmoraesdev/Job-Monitor-Painel-de-Monitoramento-de-Vagas-em-Data-Science)
