@@ -8,7 +8,7 @@ Estudante de Ciência da Computação (UniLaSalle, 2029) e estagiário em Análi
 
 ## Projetos em destaque
 
-### 🔒 [Sistema Integrado de Monitoramento — GCM São Leopoldo] (https://github.com/mathmoraesdev/sistema-integrado-monitoramento)
+### 🔒 [Sistema Integrado de Monitoramento — GCM São Leopoldo](https://github.com/mathmoraesdev/sistema-integrado-monitoramento)
 Plataforma interna com módulos de boletins, proteção à mulher, georreferenciamento e tratamento de dados. Automatiza coleta, conferência entre PDFs e planilha e padronização de endereços.
 `Python` `HTML/JavaScript` `Fuzzy matching`
 
