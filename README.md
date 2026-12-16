@@ -2,7 +2,7 @@
 
 **Análise de Dados · Python · Power BI · SQL**
 
-Estudante de Ciência da Computação (UniLaSalle, 2029) e estagiário em Análise de Dados na Guarda Civil Municipal de São Leopoldo. Transformo dados operacionais em dashboards, automações e relatórios que apoiam decisões. Também sou fundador da **Gauss Data**, consultoria de BI e automação.
+Estudante de Ciência da Computação (UniLaSalle, 2029) e estagiário em Análise de Dados na Guarda Civil Municipal de São Leopoldo. Transformo dados operacionais em dashboards, automações e relatórios que apoiam decisões. 
 
 [LinkedIn](https://linkedin.com/in/matheus-moraes-dev-) · [E-mail](mailto:math.moraes.dev@gmail.com)
 
